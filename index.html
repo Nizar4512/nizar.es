@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nizar | Bots de Discord, webs y servidores</title>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0e1525;--panel:#17213a;--line:#2a3756;--text:#eef2fb;--soft:#a9b5d0;--blue:#3d63e0;--mint:#6fdcc0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--bg);color:var(--text);font:17px/1.6 Figtree,system-ui,sans-serif}
+.wrap{max-width:960px;margin:auto;padding:0 20px}
+nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;min-height:64px}
+.logo{font-weight:800;font-size:1.4rem}
+a{color:inherit;text-decoration:none}
+nav ul{display:flex;gap:28px;list-style:none;color:var(--soft)}
+nav ul a:hover{color:var(--text)}
+#menu{display:none}
+header{padding:80px 0}
+h1{font-size:clamp(3.4rem,14vw,6rem);line-height:1.05;font-weight:800}
+header p{font-size:1.3rem;color:var(--soft);max-width:34ch;margin:12px 0 28px}
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font-size:2rem;margin-bottom:24px}
+h3{font-size:1.2rem}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.card p,ol li{color:var(--soft)}
+.card button{margin-top:auto}
+ol{padding-left:22px}
+button,.btn{font:600 1rem Figtree,system-ui,sans-serif;background:var(--blue);color:#fff;border:1px solid var(--blue);border-radius:8px;padding:12px 20px;cursor:pointer;display:inline-block}
+.sec{background:transparent;border-color:var(--line);color:var(--text)}
+button:hover,.btn:hover{filter:brightness(1.15)}
+:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+.acciones{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+dialog{margin:auto;width:min(92vw,400px);background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:12px;padding:24px}
+dialog::backdrop{background:#000b}
+.user{font-size:1.6rem;font-weight:800;color:var(--mint);user-select:all}
+footer{border-top:1px solid var(--line);padding:32px 0;color:var(--soft)}
+@media(max-width:640px){
+#menu{display:block;padding:8px 14px}
+nav ul{display:none;width:100%;flex-direction:column;gap:14px;padding:8px 0 18px}
+nav ul.abierto{display:flex}
+header{padding:56px 0}
+}
+</style>
+</head>
+<body>
+<nav aria-label="Principal"><div class="wrap">
+  <a class="logo" href="#inicio">Nizar</a>
+  <button id="menu" class="sec" aria-expanded="false">Menú</button>
+  <ul id="links">
+    <li><a href="#inicio">Inicio</a></li>
+    <li><a href="#sobre">Sobre mí</a></li>
+    <li><a href="#servicios">Servicios</a></li>
+    <li><a href="#proceso">Cómo funciona</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+  </ul>
+</div></nav>
+
+<main class="wrap">
+<header id="inicio">
+  <h1>Nizar</h1>
+  <p>Creo bots de Discord, webs y servidores. Fundador de Hispanidad RP.</p>
+  <div class="acciones">
+    <a class="btn" href="#servicios">Ver servicios gratis</a>
+    <a class="btn sec" href="https://nizar4512.github.io/negocio">Mi página de negocio</a>
+  </div>
+</header>
+
+<section id="sobre">
+  <h2>Sobre mí</h2>
+  <div class="grid">
+    <div class="card"><h3>Programación</h3><p>Sé crear bots de Discord a medida, además de webs y servidores de Discord.</p></div>
+    <div class="card"><h3>Moderación</h3><p>Moderador en más de 13 servidores de roleplay español y moderador de bots de seguridad.</p></div>
+    <div class="card"><h3>Comunidad</h3><p>Fundador de Hispanidad RP. En Discord desde junio de 2024.</p></div>
+  </div>
+</section>
+
+<section id="servicios">
+  <h2>Servicios gratis</h2>
+  <div class="grid">
+    <div class="card"><h3>Bot de Discord</h3><p>Te creo un bot con los comandos que necesites.</p><button data-s="Bot de Discord">Quiero el servicio</button></div>
+    <div class="card"><h3>Configuración de servidor</h3><p>Canales, roles y permisos ordenados.</p><button data-s="Configuración de servidor">Quiero el servicio</button></div>
+    <div class="card"><h3>Seguridad del servidor</h3><p>Ayuda para configurar bots de protección.</p><button data-s="Seguridad del servidor">Quiero el servicio</button></div>
+    <div class="card"><h3>Página web</h3><p>Una web de una página para tu servidor o proyecto.</p><button data-s="Página web">Quiero el servicio</button></div>
+  </div>
+</section>
+
+<section id="proceso">
+  <h2>Cómo funciona</h2>
+  <ol>
+    <li>Elige un servicio y pulsa «Quiero el servicio».</li>
+    <li>Envíame un mensaje en Discord contando lo que necesitas.</li>
+    <li>Acordamos los detalles y me pongo con ello.</li>
+  </ol>
+</section>
+
+<section id="contacto">
+  <h2>Contacto</h2>
+  <p>Escríbeme por mensaje directo en Discord.</p>
+  <div class="acciones"><button data-s="Contacto">Contactar con Nizar</button></div>
+</section>
+</main>
+
+<footer><div class="wrap">Nizar. Discord: nizar90_x</div></footer>
+
+<dialog id="d" aria-labelledby="t">
+  <h3 id="t"></h3>
+  <p>Envíame un mensaje en Discord a:</p>
+  <p class="user">nizar90_x</p>
+  <p id="estado" role="status"></p>
+  <div class="acciones">
+    <button id="abrir">Copiar y abrir Discord</button>
+    <button class="sec" id="cerrar">Cerrar</button>
+  </div>
+</dialog>
+
+<script>
+// Pon aquí tu ID de Discord (solo números) para abrir tu perfil directamente
+const DISCORD_ID = "";
+const $ = id => document.getElementById(id);
+$("menu").onclick = () => $("menu").setAttribute("aria-expanded", $("links").classList.toggle("abierto"));
+$("links").onclick = () => { $("links").classList.remove("abierto"); $("menu").setAttribute("aria-expanded", "false"); };
+document.querySelectorAll("[data-s]").forEach(b => b.onclick = () => {
+  $("t").textContent = b.dataset.s;
+  $("estado").textContent = "";
+  $("d").showModal();
+});
+$("cerrar").onclick = () => $("d").close();
+$("abrir").onclick = async () => {
+  try {
+    await navigator.clipboard.writeText("nizar90_x");
+    $("estado").textContent = "Usuario copiado.";
+  } catch {
+    $("estado").textContent = "Mantén pulsado el usuario para copiarlo.";
+  }
+  location.href = DISCORD_ID ? "https://discord.com/users/" + DISCORD_ID : "https://discord.com/app";
+};
+</script>
+</body>
+</html>
